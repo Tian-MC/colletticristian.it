@@ -33,6 +33,7 @@ export function StructuredData({ locale }: { locale: Locale }) {
           "@type": "Person",
           name: "Cristian Colletti",
           alternateName: site.name,
+          image: `${site.url}/me/cristian-colletti-800.webp`,
           sameAs: site.profiles.map((profile) => profile.href),
         },
       },

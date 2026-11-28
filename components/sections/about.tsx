@@ -66,38 +66,37 @@ export function About({ t, id, name }: { t: Dictionary["about"]; id: string; nam
 function Portrait({ name, role }: { name: string; role: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
-  const y = useTransform(scrollYProgress, [0, 1], ["-8%", "8%"]);
-  const rotate = useTransform(scrollYProgress, [0, 1], [-6, 6]);
+  const y = useTransform(scrollYProgress, [0, 1], ["-5%", "5%"]);
   const reduce = useReducedMotion();
 
   return (
     <Reveal className="relative mx-auto max-w-[17rem] sm:max-w-[22rem] lg:sticky lg:top-28 lg:max-w-[26rem]">
+      <motion.div
+        aria-hidden
+        initial={reduce ? false : { opacity: 0, scale: 0.94 }}
+        whileInView={{ opacity: 1, scale: 1 }}
+        viewport={{ once: true }}
+        transition={{ duration: 1.4, ease: EASE, delay: 0.3 }}
+        className="absolute -inset-3 rounded-tl-[50%_40%] rounded-tr-[50%_40%] rounded-b-[3.25rem] bg-[linear-gradient(160deg,var(--violet),var(--coral)_55%,var(--teal))] p-[1.5px] [mask:linear-gradient(#000_0_0)_content-box_exclude,linear-gradient(#000_0_0)]"
+      />
       <div
         ref={ref}
         className="relative aspect-[4/5] overflow-hidden rounded-tl-[50%_40%] rounded-tr-[50%_40%] rounded-b-[2.5rem] border border-line/70 bg-night shadow-[0_40px_80px_-40px_var(--shadow-tint)]"
       >
-        <motion.div aria-hidden style={reduce ? undefined : { y }} className="absolute -inset-[10%]">
-          <div className="absolute inset-0 bg-[radial-gradient(80%_60%_at_70%_20%,oklch(0.68_0.2_300/0.9),transparent_70%),radial-gradient(70%_60%_at_15%_90%,oklch(0.66_0.2_15/0.8),transparent_70%),radial-gradient(55%_45%_at_95%_100%,oklch(0.8_0.15_70/0.6),transparent_70%),linear-gradient(180deg,oklch(0.33_0.14_292),oklch(0.2_0.08_292))]" />
-          <motion.span
-            style={reduce ? undefined : { rotate }}
-            className="absolute inset-0 grid place-items-center font-display text-[18rem] leading-none text-white/90 italic [font-variation-settings:'SOFT'_100,'WONK'_1]"
-          >
-            T
-          </motion.span>
-        </motion.div>
-        <svg viewBox="0 0 400 500" className="absolute inset-0 h-full w-full" fill="none" aria-hidden>
-          <motion.path
-            d="M-20 380 C 80 360, 120 250, 200 270 S 300 420, 420 300"
-            stroke="white"
-            strokeOpacity="0.7"
-            strokeWidth="1.5"
-            strokeLinecap="round"
-            initial={{ pathLength: 0 }}
-            whileInView={{ pathLength: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 2.2, ease: EASE, delay: 0.3 }}
+        <motion.div style={reduce ? undefined : { y }} className="absolute inset-x-0 -inset-y-[6%]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/me/cristian-colletti-800.webp"
+            srcSet="/me/cristian-colletti-480.webp 480w, /me/cristian-colletti-800.webp 800w, /me/cristian-colletti-1120.webp 1120w"
+            sizes="(min-width: 1024px) 26rem, (min-width: 640px) 22rem, 17rem"
+            alt="Cristian Colletti"
+            width={1120}
+            height={1579}
+            loading="lazy"
+            decoding="async"
+            className="size-full object-cover object-top"
           />
-        </svg>
+        </motion.div>
         <div className="grain absolute inset-0 mix-blend-overlay" />
       </div>
 
