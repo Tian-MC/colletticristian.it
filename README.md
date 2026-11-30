@@ -16,8 +16,7 @@ https://colletticristian.it
 - `app/`: le pagine, una cartella per lingua
 - `components/`: sezioni della home, pagine dei servizi e casi studio
 - `content/`: tutti i testi (`it.ts`, `en.ts`) e gli indirizzi delle pagine
-- `server/contact.mjs`: riceve il form dei contatti e lo inoltra su Telegram
-- `deploy/`: configurazione di nginx, servizio systemd e statistiche con GoAccess
+- `deploy/`: configurazione di nginx e statistiche con GoAccess
 
 ## Avvio
 

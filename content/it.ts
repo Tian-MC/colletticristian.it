@@ -302,6 +302,7 @@ export const it: Dictionary = {
   contact: {
     eyebrow: "Contatti",
     title: "Scrivimi come *preferisci.*",
+    lead: "Niente moduli da compilare: scegli il canale che usi di più e mi scrivi direttamente. Ti rispondo io, in prima persona.",
     whatsappHint: "Il modo più veloce",
     emailHint: "Per raccontarmi con calma",
     phoneLabel: "Telefono",
@@ -310,37 +311,6 @@ export const it: Dictionary = {
     copyLabel: "Copia l’indirizzo email",
     copiedLabel: "Email copiata",
     weekendNote: "Se mi scrivi nel fine settimana, ti rispondo il lunedì dalle 13:00.",
-    form: {
-      title: "Oppure raccontami in due righe",
-      subtitle: "Ti rispondo io, con calma e senza impegno.",
-      nameLabel: "Il tuo nome",
-      namePlaceholder: "Es. Giulia",
-      contactLabel: "Email o telefono",
-      contactPlaceholder: "Dove posso risponderti?",
-      needsLegend: "Di cosa avresti bisogno?",
-      needs: ["Un sito nuovo", "Rinnovare il mio sito", "Risparmiare tempo", "Uno strumento su misura", "Un consiglio", "Non lo so ancora"],
-      messageLabel: "Raccontami qualcosa in più",
-      optional: "(facoltativo)",
-      messagePlaceholder: "Che lavoro fai, cosa vorresti migliorare, se hai già un sito…",
-      honeypot: "Lascia vuoto questo campo",
-      nameError: "Come ti chiami? Mi basta il nome.",
-      contactError: "Lasciami un’email o un numero per risponderti.",
-      privacyBefore: "Uso i tuoi dati solo per risponderti. Niente newsletter, niente spam. Tutti i dettagli sono nella",
-      privacyLink: "pagina sulla privacy",
-      privacyAfter: ".",
-      submit: "Invia il messaggio",
-      sending: "Invio in corso…",
-      error: "Qualcosa non ha funzionato. Riprova, oppure scrivimi direttamente a {email}.",
-      limited: "Sono arrivati troppi messaggi in poco tempo. Riprova più tardi, oppure scrivimi direttamente a {email}.",
-      sentBefore: "Grazie,",
-      sentAfter: "!",
-      sentText: "Ho ricevuto il tuo messaggio. Ti rispondo al più presto, promesso.",
-      sentTextMail:
-        "Si è aperta la tua app di posta con il messaggio già pronto: premi invia e ti rispondo al più presto.",
-      another: "Scrivi un altro messaggio",
-      mailSubject: "Richiesta dal sito:",
-      mailLabels: { name: "Nome", contact: "Contatto", needs: "Mi serve" },
-    },
   },
   footer: {
     claim: "Tecnologia su misura, _spiegata semplice._",
@@ -375,17 +345,16 @@ export const it: Dictionary = {
         content: [
           "Il sito raccoglie soltanto i dati necessari al suo funzionamento e quelli che scegli volontariamente di comunicarmi.",
           [
-            "**Modulo di contatto:** nome, recapito indicato (email o telefono), esigenze selezionate e contenuto del messaggio.",
             "**Contatti diretti:** le informazioni che scegli di inviarmi tramite email, telefono o WhatsApp.",
             "**Dati tecnici:** durante la normale navigazione il server e i servizi che proteggono il sito possono trattare informazioni tecniche come indirizzo IP, data e ora della richiesta, pagina richiesta, user agent e informazioni necessarie al funzionamento e alla sicurezza del sito.",
           ],
-          "Ti chiedo di non inserire nel modulo dati particolarmente delicati o informazioni non necessarie alla richiesta.",
+          "Ti chiedo di non inviarmi dati particolarmente delicati o informazioni non necessarie alla richiesta.",
         ],
       },
       {
         title: "Perché vengono trattati",
         content: [
-          "I dati inviati tramite il modulo o attraverso i miei recapiti vengono utilizzati esclusivamente per leggere la tua richiesta, risponderti e, quando richiesto, valutare o preparare un possibile servizio, preventivo o collaborazione.",
+          "I dati che mi invii attraverso i miei recapiti vengono utilizzati esclusivamente per leggere la tua richiesta, risponderti e, quando richiesto, valutare o preparare un possibile servizio, preventivo o collaborazione.",
           "Quando mi contatti per chiedere informazioni su un servizio, richiedere un preventivo o avviare una collaborazione, il trattamento è necessario per eseguire misure precontrattuali adottate su tua richiesta, ai sensi dell’articolo 6, paragrafo 1, lettera b) del GDPR.",
           "I dati tecnici e di sicurezza vengono invece trattati per il legittimo interesse a mantenere il sito funzionante e sicuro, prevenire abusi e diagnosticare eventuali problemi tecnici, ai sensi dell’articolo 6, paragrafo 1, lettera f) del GDPR.",
           "Gli stessi log tecnici servono anche a ricavare statistiche complessive sulle visite, come il numero di pagine viste, le pagine più lette e i siti da cui arrivano i visitatori. Le elaboro direttamente sul server con GoAccess, senza cookie e senza servizi esterni, e negli indirizzi IP l’ultima parte viene cancellata. Anche questo avviene per legittimo interesse, ai sensi dell’articolo 6, paragrafo 1, lettera f) del GDPR.",
@@ -394,20 +363,11 @@ export const it: Dictionary = {
         ],
       },
       {
-        title: "Il modulo di contatto",
-        content: [
-          "I dati richiesti come obbligatori nel modulo sono necessari per poter comprendere e gestire la richiesta. Se non fornisci un recapito utilizzabile, potrei non essere in grado di risponderti.",
-          "Il modulo utilizza inoltre alcune misure tecniche per ridurre spam e abusi: un campo nascosto destinato a intercettare invii automatici e un limite al numero di messaggi provenienti dallo stesso indirizzo IP.",
-          "Il sistema consente al massimo 3 invii in un’ora dallo stesso indirizzo IP. Il relativo conteggio viene mantenuto temporaneamente in memoria e non viene utilizzato per profilazione o finalità commerciali.",
-        ],
-      },
-      {
         title: "A chi possono essere comunicati i dati",
         content: [
           "Per far funzionare il sito e ricevere i messaggi utilizzo alcuni servizi tecnici esterni. Questi servizi possono quindi trattare alcuni dati strettamente necessari alla loro funzione.",
           [
             "**Cloudflare:** viene utilizzato per instradare e proteggere il traffico del sito. Può quindi trattare dati tecnici relativi alle richieste, incluso l’indirizzo IP.",
-            "**Telegram:** i messaggi inviati attraverso il modulo vengono recapitati al titolare tramite un bot Telegram. Il contenuto del modulo passa quindi dall’infrastruttura di Telegram.",
             "**WhatsApp:** se scegli volontariamente di contattarmi tramite WhatsApp, i dati della conversazione vengono trattati tramite il servizio WhatsApp.",
             "**Fornitore dell’infrastruttura server:** i dati tecnici necessari a servire il sito possono essere trattati dall’infrastruttura sulla quale è ospitato il server.",
           ],
@@ -419,7 +379,6 @@ export const it: Dictionary = {
         content: [
           "Alcuni dei servizi utilizzati operano attraverso infrastrutture internazionali e possono comportare il trattamento o il trasferimento di dati personali al di fuori dello Spazio Economico Europeo.",
           "Cloudflare dichiara di utilizzare, quando necessario, le Clausole Contrattuali Standard approvate dalla Commissione europea come garanzia per i trasferimenti internazionali.",
-          "Telegram dichiara che, per gli utenti dello Spazio Economico Europeo, i dati sono conservati principalmente in data center nei Paesi Bassi e che alcuni trasferimenti verso società del gruppo sono regolati attraverso Clausole Contrattuali Standard.",
           "WhatsApp opera su scala globale e dichiara che le informazioni possono essere trasferite anche verso Paesi al di fuori dello Spazio Economico Europeo, compresi gli Stati Uniti, secondo le garanzie indicate nella propria informativa privacy.",
         ],
       },
@@ -429,7 +388,7 @@ export const it: Dictionary = {
           "I log tecnici del server vengono conservati per circa 14 giorni e successivamente eliminati automaticamente, salvo necessità eccezionali legate alla sicurezza o all’accertamento di abusi.",
           "Le statistiche complessive sulle visite, con gli indirizzi IP già accorciati, vengono conservate per circa 13 mesi.",
           "I messaggi ricevuti vengono conservati per il tempo necessario a gestire la richiesta e gli eventuali rapporti che ne derivano. Quando non sono più necessari rispetto allo scopo per cui sono stati ricevuti, vengono eliminati, salvo la necessità di conservarli ulteriormente per obblighi di legge o per la tutela di un diritto.",
-          "I dati presenti sui servizi di comunicazione utilizzati, come Telegram, email e WhatsApp, possono essere soggetti anche ai tempi e alle modalità di conservazione previsti dai rispettivi servizi.",
+          "I dati presenti sui servizi di comunicazione utilizzati, come email e WhatsApp, possono essere soggetti anche ai tempi e alle modalità di conservazione previsti dai rispettivi servizi.",
         ],
       },
       {
@@ -461,13 +420,12 @@ export const it: Dictionary = {
         content: [
           [
             "[Privacy Policy di Cloudflare](https://www.cloudflare.com/privacypolicy/)",
-            "[Privacy Policy di Telegram](https://telegram.org/privacy)",
             "[Privacy Policy di WhatsApp](https://www.whatsapp.com/legal/privacy-policy-eea)",
           ],
         ],
       },
     ],
-    updated: "Ultimo aggiornamento: 15 novembre 2026.",
+    updated: "Ultimo aggiornamento: 30 novembre 2026.",
   },
   pages: {
     common: {

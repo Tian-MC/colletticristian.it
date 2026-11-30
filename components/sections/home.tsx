@@ -51,8 +51,6 @@ export function Home({ locale }: { locale: Locale }) {
           id={t.ids.contact}
           info={t.contactInfo}
           whatsappHref={whatsapp}
-          privacyHref={paths.privacy[locale]}
-          locale={locale}
         />
       </main>
       <SiteFooter locale={locale} />

@@ -20,7 +20,6 @@ export const site = {
   phoneDisplay: "+39 324 251 7364",
   phoneHref: "tel:+393242517364",
   whatsappDisplay: "+39 324 251 7364",
-  formEndpoint: "/api/contact",
   profiles: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/cristian-colletti-0137b31b2/" },
     { label: "GitHub", href: "https://github.com/Tian-MC" },

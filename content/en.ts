@@ -302,6 +302,7 @@ export const en: Dictionary = {
   contact: {
     eyebrow: "Contact",
     title: "Get in touch *your way.*",
+    lead: "No forms to fill in: pick the channel you use most and write to me directly. I’ll reply myself, in person.",
     whatsappHint: "The quickest way",
     emailHint: "To tell me the full story",
     phoneLabel: "Phone",
@@ -310,36 +311,6 @@ export const en: Dictionary = {
     copyLabel: "Copy the email address",
     copiedLabel: "Email copied",
     weekendNote: "If you write at the weekend, I’ll reply on Monday from 1 pm.",
-    form: {
-      title: "Or tell me in a few lines",
-      subtitle: "I’ll get back to you myself, with no strings attached.",
-      nameLabel: "Your name",
-      namePlaceholder: "e.g. Emma",
-      contactLabel: "Email or phone",
-      contactPlaceholder: "Where can I reach you?",
-      needsLegend: "What do you need?",
-      needs: ["A new website", "A refresh of my website", "Saving time", "A tailor-made tool", "Some advice", "Not sure yet"],
-      messageLabel: "Tell me a bit more",
-      optional: "(optional)",
-      messagePlaceholder: "What you do, what you’d like to improve, whether you already have a website…",
-      honeypot: "Leave this field empty",
-      nameError: "What’s your name? Your first name is fine.",
-      contactError: "Leave me an email or a number so I can reply.",
-      privacyBefore: "I only use your details to reply to you. No newsletters, no spam. Details in the",
-      privacyLink: "Privacy Policy",
-      privacyAfter: ".",
-      submit: "Send message",
-      sending: "Sending…",
-      error: "Something went wrong. Please try again, or email me directly at {email}.",
-      limited: "Too many messages have arrived in a short time. Please try again later, or email me directly at {email}.",
-      sentBefore: "Thanks,",
-      sentAfter: "!",
-      sentText: "I’ve received your message. I’ll get back to you as soon as possible, promise.",
-      sentTextMail: "Your email app has opened with the message ready to go: hit send and I’ll get back to you as soon as possible.",
-      another: "Send another message",
-      mailSubject: "Enquiry from the website:",
-      mailLabels: { name: "Name", contact: "Contact", needs: "I need" },
-    },
   },
   footer: {
     claim: "Tailor-made tech, _in plain English._",
@@ -373,17 +344,16 @@ export const en: Dictionary = {
         content: [
           "The website only collects the data needed for it to work and the data you choose to share with me voluntarily.",
           [
-            "**Contact form:** name, the contact details you provide (email or phone), the needs you select and the content of your message.",
             "**Direct contact:** the information you choose to send me by email, phone or WhatsApp.",
             "**Technical data:** during normal browsing, the server and the services that protect the website may process technical information such as your IP address, the date and time of the request, the page requested, the user agent and information needed for the website to work and remain secure.",
           ],
-          "Please do not include particularly sensitive data, or information that is not needed for your request, in the form.",
+          "Please do not send me particularly sensitive data, or information that is not needed for your request.",
         ],
       },
       {
         title: "Purposes and legal bases",
         content: [
-          "Data sent through the form or via my contact details is used exclusively to read your request, reply to you and, where requested, assess or prepare a possible service, quote or collaboration.",
+          "Data you send me via my contact details is used exclusively to read your request, reply to you and, where requested, assess or prepare a possible service, quote or collaboration.",
           "When you contact me to ask about a service, request a quote or start a collaboration, the processing is necessary in order to take steps at your request prior to entering into a contract, pursuant to Article 6(1)(b) of the GDPR.",
           "Technical and security data, on the other hand, is processed on the basis of the legitimate interest in keeping the website working and secure, preventing abuse and diagnosing any technical problems, pursuant to Article 6(1)(f) of the GDPR.",
           "The same technical logs are also used to produce overall visit statistics, such as the number of page views, the most-read pages and the websites visitors come from. I process them directly on the server with GoAccess, with no cookies and no external services, and the last part of each IP address is removed. This too is based on legitimate interest, pursuant to Article 6(1)(f) of the GDPR.",
@@ -392,20 +362,11 @@ export const en: Dictionary = {
         ],
       },
       {
-        title: "The contact form",
-        content: [
-          "The data marked as required in the form is necessary to understand and handle your request. If you do not provide usable contact details, I may not be able to reply to you.",
-          "The form also uses some technical measures to reduce spam and abuse: a hidden field designed to catch automated submissions and a limit on the number of messages from the same IP address.",
-          "The system allows a maximum of 3 submissions per hour from the same IP address. This count is kept temporarily in memory and is not used for profiling or commercial purposes.",
-        ],
-      },
-      {
         title: "Recipients",
         content: [
           "To run the website and receive messages, I use some external technical services. These services may therefore process certain data strictly necessary for their function.",
           [
             "**Cloudflare:** used to route and protect the website’s traffic. It may therefore process technical data relating to requests, including the IP address.",
-            "**Telegram:** messages sent through the form are delivered to the data controller via a Telegram bot. The content of the form therefore passes through Telegram’s infrastructure.",
             "**WhatsApp:** if you choose to contact me via WhatsApp, the conversation data is processed through the WhatsApp service.",
             "**Server infrastructure provider:** the technical data needed to serve the website may be processed by the infrastructure on which the server is hosted.",
           ],
@@ -417,7 +378,6 @@ export const en: Dictionary = {
         content: [
           "Some of the services used operate through international infrastructure and may involve the processing or transfer of personal data outside the European Economic Area.",
           "Cloudflare states that, where necessary, it uses the Standard Contractual Clauses approved by the European Commission as a safeguard for international transfers.",
-          "Telegram states that, for users in the European Economic Area, data is stored mainly in data centres in the Netherlands and that some transfers to group companies are governed by Standard Contractual Clauses.",
           "WhatsApp operates globally and states that information may also be transferred to countries outside the European Economic Area, including the United States, under the safeguards set out in its privacy policy.",
         ],
       },
@@ -427,7 +387,7 @@ export const en: Dictionary = {
           "The server’s technical logs are kept for about 14 days and then deleted automatically, except where exceptionally necessary for security purposes or to investigate abuse.",
           "Overall visit statistics, with IP addresses already shortened, are kept for about 13 months.",
           "Messages received are kept for as long as necessary to handle the request and any relationship arising from it. Once they are no longer needed for the purpose for which they were received, they are deleted, unless they must be kept longer to comply with legal obligations or to protect a right.",
-          "Data held on the communication services used, such as Telegram, email and WhatsApp, may also be subject to the retention periods and practices of the respective services.",
+          "Data held on the communication services used, such as email and WhatsApp, may also be subject to the retention periods and practices of the respective services.",
         ],
       },
       {
@@ -459,13 +419,12 @@ export const en: Dictionary = {
         content: [
           [
             "[Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/)",
-            "[Telegram Privacy Policy](https://telegram.org/privacy)",
             "[WhatsApp Privacy Policy](https://www.whatsapp.com/legal/privacy-policy-eea)",
           ],
         ],
       },
     ],
-    updated: "Last updated: 15 November 2026.",
+    updated: "Last updated: 30 November 2026.",
   },
   pages: {
     common: {

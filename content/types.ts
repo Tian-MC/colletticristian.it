@@ -154,6 +154,7 @@ export type Dictionary = {
   contact: {
     eyebrow: string;
     title: string;
+    lead: string;
     whatsappHint: string;
     emailHint: string;
     phoneLabel: string;
@@ -162,36 +163,6 @@ export type Dictionary = {
     copyLabel: string;
     copiedLabel: string;
     weekendNote: string;
-    form: {
-      title: string;
-      subtitle: string;
-      nameLabel: string;
-      namePlaceholder: string;
-      contactLabel: string;
-      contactPlaceholder: string;
-      needsLegend: string;
-      needs: string[];
-      messageLabel: string;
-      optional: string;
-      messagePlaceholder: string;
-      honeypot: string;
-      nameError: string;
-      contactError: string;
-      privacyBefore: string;
-      privacyLink: string;
-      privacyAfter: string;
-      submit: string;
-      sending: string;
-      error: string;
-      limited: string;
-      sentBefore: string;
-      sentAfter: string;
-      sentText: string;
-      sentTextMail: string;
-      another: string;
-      mailSubject: string;
-      mailLabels: { name: string; contact: string; needs: string };
-    };
   };
   footer: {
     claim: Rich;
