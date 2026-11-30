@@ -9,6 +9,9 @@ export function layoutMetadata(locale: Locale): Metadata {
     metadataBase: new URL(site.url),
     title: { default: t.meta.title, template: `%s · ${site.name}` },
     description: t.meta.description,
+    applicationName: site.name,
+    authors: [{ name: site.name, url: site.url }],
+    creator: site.name,
   };
 }
 
@@ -26,7 +29,7 @@ export function pageMetadata(locale: Locale, page: Page): Metadata {
   const title = home ? meta.title : `${meta.title} · ${site.name}`;
   const description = meta.description;
   const socialTitle = home ? t.meta.ogTitle : title;
-  const image = { url: `/og/tian-${locale}.jpg`, width: 1200, height: 630, alt: t.meta.ogImageAlt, type: "image/jpeg" };
+  const image = { url: `/og/cristian-colletti-${locale}.jpg`, width: 1200, height: 630, alt: t.meta.ogImageAlt, type: "image/jpeg" };
 
   return {
     title: home ? { absolute: meta.title } : meta.title,

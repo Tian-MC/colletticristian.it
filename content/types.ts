@@ -47,6 +47,7 @@ export type Dictionary = {
     description: string;
     ogTitle: string;
     ogImageAlt: string;
+    jobTitle: string;
     ogLocale: string;
     language: string;
   };

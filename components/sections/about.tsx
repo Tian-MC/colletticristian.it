@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 
 const commitmentTones = ["tone-violet", "tone-coral", "tone-teal"];
 
-export function About({ t, id, name }: { t: Dictionary["about"]; id: string; name: string }) {
+export function About({ t, id, name, signature }: { t: Dictionary["about"]; id: string; name: string; signature: string }) {
   return (
     <section id={id} tabIndex={-1} className="relative py-20 md:py-24">
       <div className="container-site grid gap-16 lg:grid-cols-12 lg:gap-10">
@@ -56,7 +56,7 @@ export function About({ t, id, name }: { t: Dictionary["about"]; id: string; nam
             ))}
           </dl>
 
-          <Signature name={name} />
+          <Signature name={signature} />
         </div>
       </div>
     </section>

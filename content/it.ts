@@ -3,11 +3,12 @@ import type { Dictionary } from "./types";
 export const it: Dictionary = {
   locale: "it",
   meta: {
-    title: "Tian, informatico a Parma: siti web e gestionali su misura",
+    title: "Cristian Colletti | Sviluppatore web e informatico a Parma",
     description:
-      "Informatico a Parma: siti web, gestionali e strumenti su misura per professionisti e piccole attività, spiegati senza paroloni. Prima chiamata gratuita.",
-    ogTitle: "Tian: metto ordine nel tuo digitale",
-    ogImageAlt: "Tian, informatico a Parma: «Metto ordine nel tuo digitale.» Siti web, gestionali e soluzioni digitali.",
+      "Cristian Colletti, sviluppatore software e consulente informatico a Parma. Realizzazione di siti web, gestionali su misura, assistenza informatica e amministrazione di sistemi.",
+    ogTitle: "Cristian Colletti: metto ordine nel tuo digitale",
+    ogImageAlt: "Cristian Colletti, sviluppatore web e informatico a Parma: «Metto ordine nel tuo digitale.» Siti web, gestionali e assistenza informatica.",
+    jobTitle: "Sviluppatore software, consulente informatico e sistemista",
     ogLocale: "it_IT",
     language: "it-IT",
   },
@@ -24,7 +25,7 @@ export const it: Dictionary = {
   },
   ui: {
     skipLink: "Vai al contenuto",
-    homeLabel: "Tian, pagina iniziale",
+    homeLabel: "Cristian Colletti, pagina iniziale",
     backHome: "Torna alla home",
     mainNav: "Navigazione principale",
     footerNav: "Navigazione secondaria",
@@ -66,9 +67,9 @@ export const it: Dictionary = {
   hero: {
     badge: "Disponibile per nuovi progetti",
     title: "Metto ordine | nel tuo *digitale.*",
-    subtitle: "Informatico a Parma: sviluppo siti web, gestionali su misura e soluzioni digitali.",
+    subtitle: "Cristian Colletti, informatico a Parma: sviluppo siti web, gestionali su misura e assistenza informatica.",
     intro:
-      "Sono **Cristian**, in arte **Tian**. Lavoro con professionisti e piccole attività, e ti spiego tutto senza paroloni. Tu pensi al tuo lavoro: _al resto penso io._",
+      "Per tutti sono **Tian**. Lavoro con professionisti e piccole attività, e ti spiego tutto senza paroloni. Tu pensi al tuo lavoro: _al resto penso io._",
     secondary: "Guarda qualche esempio",
     reassurance: ["Prima chiamata gratuita", "Nessun impegno", "Zero paroloni"],
     noteBefore: "Prima: un bel groviglio.",
@@ -76,9 +77,9 @@ export const it: Dictionary = {
   },
   about: {
     eyebrow: "Chi sono",
-    title: "Sono Tian. Aiuto persone e attività a usare la tecnologia *senza subirla.*",
+    title: "Sono Cristian. Aiuto persone e attività a usare la tecnologia *senza subirla.*",
     paragraphs: [
-      "Lavoro in prima persona, e non è un caso: così ogni progetto passa dalle mie mani, dal primo caffè alla consegna. Niente intermediari, niente passaggi di mano.",
+      "Sono un informatico indipendente di Parma: sviluppatore software, consulente informatico e sistemista. Lavoro in prima persona, e non è un caso: così ogni progetto passa dalle mie mani, dal primo caffè alla consegna. Niente intermediari, niente passaggi di mano.",
       "Parto sempre da una domanda semplice, _cosa ti fa perdere tempo, oggi?_, e costruisco la risposta più adatta. A volte è un sito nuovo, a volte uno strumento su misura. A volte basta il consiglio giusto.",
     ],
     commitments: [
@@ -86,7 +87,7 @@ export const it: Dictionary = {
       { value: "24h", label: "al massimo per ricevere una mia risposta" },
       { value: "0", label: "paroloni, costi nascosti o sorprese" },
     ],
-    portraitRole: "Consulenza e progetti digitali · Parma",
+    portraitRole: "Sviluppatore e sistemista · Parma",
   },
   translator: {
     eyebrow: "Niente paroloni",
@@ -144,7 +145,7 @@ export const it: Dictionary = {
         id: "support",
         title: "Un informatico su cui contare",
         lead: "Un computer che fa i capricci, una rete da sistemare, un sito da aggiornare, anche se non l’ho fatto io, o un dubbio improvviso: hai un riferimento diretto che ti risponde davvero.",
-        examples: ["Tecnico PC", "Sistemista: reti e server", "Siti anche non fatti da me", "Assistenza continuativa"],
+        examples: ["Tecnico informatico", "Sistemista: reti, server e NAS", "Siti anche non fatti da me", "Assistenza continuativa"],
         idealFor: "Per chi vuole stare tranquillo, senza dover inseguire nessuno.",
       },
     ],
@@ -290,7 +291,7 @@ export const it: Dictionary = {
       },
       {
         q: "Lavori solo a Parma?",
-        a: "Sono di Parma e qui posso incontrarti di persona, magari davanti a un caffè. Ma lavoro volentieri anche a distanza: ci sentiamo al telefono o in videochiamata, ovunque tu sia.",
+        a: "Sono di Parma e qui posso incontrarti di persona, magari davanti a un caffè, oppure venire da te, a casa o in ufficio. Ma lavoro volentieri anche a distanza: ci sentiamo al telefono o in videochiamata, ovunque tu sia.",
       },
       {
         q: "Il sito sarà davvero mio?",
@@ -343,7 +344,7 @@ export const it: Dictionary = {
   },
   footer: {
     claim: "Tecnologia su misura, _spiegata semplice._",
-    tagline: "Siti web e soluzioni digitali su misura, per professionisti e piccole attività. Da Parma, in tutta Italia.",
+    tagline: "Sviluppatore software, consulente informatico e sistemista a Parma. Siti web, gestionali e assistenza per professionisti e piccole attività, in tutta Italia.",
     navTitle: "Naviga",
     servicesTitle: "Servizi",
     contactTitle: "Scrivimi",
@@ -499,7 +500,7 @@ export const it: Dictionary = {
         serviceType: "Realizzazione siti web",
         eyebrow: "Siti web · Parma",
         title: "Un sito che *ti somiglia,* | e che si fa trovare.",
-        lead: "Realizzo siti web per professionisti e piccole attività: curati, veloci e facili da usare anche da telefono. Se sei a **Parma** ci vediamo di persona, altrimenti lavoriamo a distanza. Dalla prima chiamata alla messa online, e anche dopo, il riferimento sono io.",
+        lead: "Sono sviluppatore web a Parma e realizzo siti per professionisti e piccole attività: curati, veloci e facili da usare anche da telefono. Se sei a **Parma** ci vediamo di persona, altrimenti lavoriamo a distanza. Dalla prima chiamata alla messa online, e anche dopo, il riferimento sono io.",
         offer: {
           eyebrow: "Cosa posso realizzare",
           title: "Dal sito della tua attività *al menù digitale.*",
@@ -544,14 +545,14 @@ export const it: Dictionary = {
       },
       software: {
         meta: {
-          title: "Gestionali su misura a Parma",
+          title: "Sviluppo gestionali su misura a Parma",
           description: "Gestionali e strumenti su misura per piccole attività di Parma: prenotazioni, promemoria, preventivi e dati in ordine, costruiti attorno a come lavori.",
         },
         nav: "Gestionali su misura",
         serviceType: "Sviluppo di gestionali e software su misura",
         eyebrow: "Gestionali su misura · Parma",
         title: "Lo strumento giusto è quello *fatto per te.*",
-        lead: "Quando i programmi già pronti non bastano, o ti costringono a lavorare a modo loro, costruisco lo strumento che ti serve: semplice da usare e pensato attorno al tuo modo di lavorare. Per professionisti e piccole attività di **Parma**, o a distanza.",
+        lead: "Quando i programmi già pronti non bastano, o ti costringono a lavorare a modo loro, da sviluppatore software costruisco lo strumento che ti serve: semplice da usare e pensato attorno al tuo modo di lavorare. Per professionisti e piccole attività di **Parma**, o a distanza.",
         offer: {
           eyebrow: "Cosa posso costruire",
           title: "Meno lavoro ripetitivo, *più tempo per il resto.*",
@@ -599,14 +600,14 @@ export const it: Dictionary = {
       },
       support: {
         meta: {
-          title: "Assistenza informatica, tecnico PC e sistemista a Parma",
-          description: "Assistenza informatica a Parma: computer, reti e sistemi, siti anche WordPress e non fatti da me, consulenza onesta. Con canone mensile o a intervento.",
+          title: "Tecnico informatico e sistemista a Parma",
+          description: "Tecnico informatico e sistemista a Parma: assistenza a domicilio e in ufficio per computer, reti, server Linux e NAS, siti anche WordPress. Canone o a intervento.",
         },
         nav: "Consulenza e assistenza",
-        serviceType: "Assistenza informatica, tecnico PC e sistemista",
-        eyebrow: "Consulenza e assistenza · Parma",
+        serviceType: "Assistenza informatica, tecnico informatico e sistemista",
+        eyebrow: "Tecnico informatico · Parma",
         title: "Un informatico di fiducia, *quando ti serve.*",
-        lead: "Non sempre serve un progetto nuovo. A volte serve un computer che torni a funzionare, una rete da sistemare, un sito da rimettere in sesto, o qualcuno che ti dica onestamente se una spesa ha senso. Di persona a **Parma**, oppure al telefono e in videochiamata.",
+        lead: "Non sempre serve un progetto nuovo. A volte serve un computer che torni a funzionare, una rete da sistemare, un sito da rimettere in sesto, o qualcuno che ti dica onestamente se una spesa ha senso. Per privati, professionisti e piccole attività: di persona a **Parma**, anche a domicilio, oppure al telefono e in videochiamata.",
         offer: {
           eyebrow: "Di cosa mi occupo",
           title: "Computer, reti, siti *e consigli onesti.*",
@@ -614,9 +615,9 @@ export const it: Dictionary = {
             {
               title: "Computer e sistemi",
               items: [
-                { title: "Tecnico per i computer", text: "Computer lenti, che non partono o che danno errori, installazioni e configurazioni: rimetto in sesto i computer con cui lavori." },
+                { title: "Tecnico per i computer", text: "Computer lenti, che non partono o che danno errori, installazioni e configurazioni: rimetto in sesto i computer con cui lavori, anche a domicilio." },
                 { title: "Reti e stampanti", text: "Una connessione che non arriva, una stampante che non stampa, dispositivi che non si parlano: sistemo la rete del tuo ufficio o del tuo negozio." },
-                { title: "Sistemista", text: "Server, email e servizi su cui si regge la tua attività: li configuro, li tengo aggiornati e intervengo quando qualcosa non va." },
+                { title: "Sistemista", text: "Server Linux, NAS, email e servizi su cui si regge la tua attività: li configuro, li tengo aggiornati e intervengo quando qualcosa non va." },
               ],
             },
             {
@@ -643,7 +644,7 @@ export const it: Dictionary = {
           items: [
             { title: "Parli sempre con me", text: "Una sola persona di riferimento, dall’inizio alla fine: niente intermediari, niente passaggi di mano." },
             { title: "Ti rispondo davvero", text: "Di solito entro poche ore, al massimo entro 24, dal lunedì al venerdì dalle 13:00 alle 20:00." },
-            { title: "Di persona o a distanza", text: "Se sei a Parma possiamo vederci, magari davanti a un caffè. Altrimenti telefono o videochiamata." },
+            { title: "Di persona o a distanza", text: "Se sei a Parma vengo da te, a casa o in ufficio, oppure ci vediamo davanti a un caffè. Altrimenti telefono o videochiamata." },
             { title: "Come preferisci pagare", text: "Con un canone mensile l’assistenza è compresa; altrimenti paghi solo le modifiche medie e grandi. Quelle piccole costano pochissimo, spesso niente." },
             { title: "Senza venderti nulla", text: "Se una cosa non ti serve te lo dico, anche se significa lavorare meno." },
           ],

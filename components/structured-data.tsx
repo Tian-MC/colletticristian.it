@@ -1,49 +1,28 @@
 import { getDictionary, paths } from "@/content/i18n";
 import { site } from "@/content/site";
 import type { Locale } from "@/content/types";
+import { absoluteUrl, businessNode, contactNode, jsonLd, personNode, schemaIds, webPageNode, websiteNode } from "@/lib/schema";
 
 export function StructuredData({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
-  const url = `${site.url}${paths.home[locale]}`;
 
   const data = {
     "@context": "https://schema.org",
     "@graph": [
+      websiteNode(),
       {
-        "@type": "WebSite",
-        "@id": `${url}#sito`,
-        url,
-        name: site.name,
-        inLanguage: t.meta.language,
-        publisher: { "@id": `${site.url}/#servizio` },
+        ...webPageNode(locale, paths.home[locale], t.meta.title, t.meta.description, {
+          mainEntity: { "@id": schemaIds.person },
+          about: { "@id": schemaIds.person },
+          primaryImageOfPage: absoluteUrl(site.photo),
+        }),
+        "@type": "ProfilePage",
       },
-      {
-        "@type": "ProfessionalService",
-        "@id": `${site.url}/#servizio`,
-        name: site.name,
-        url: site.url,
-        description: t.meta.description,
-        logo: `${site.url}/logo.png`,
-        image: `${site.url}/og/tian-${locale}.jpg`,
-        email: site.email,
-        telephone: site.phoneHref.replace("tel:", ""),
-        address: { "@type": "PostalAddress", addressLocality: site.city, addressRegion: site.region, addressCountry: "IT" },
-        areaServed: [{ "@type": "City", name: site.city }, { "@type": "Country", name: locale === "en" ? "Italy" : "Italia" }],
-        founder: {
-          "@type": "Person",
-          name: "Cristian Colletti",
-          alternateName: site.name,
-          image: `${site.url}/me/cristian-colletti-800.webp`,
-          sameAs: site.profiles.map((profile) => profile.href),
-        },
-      },
+      personNode(locale),
+      contactNode(locale),
+      businessNode(locale),
     ],
   };
 
-  return (
-    <script
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }}
-    />
-  );
+  return <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(data)} />;
 }

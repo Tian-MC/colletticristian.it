@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return Object.values(paths).flatMap((page) =>
     Object.values(page).map((path) => ({
       url: url(path),
-      alternates: { languages: { it: url(page.it), en: url(page.en) } },
+      alternates: { languages: { it: url(page.it), en: url(page.en), "x-default": url(page.it) } },
     })),
   );
 }

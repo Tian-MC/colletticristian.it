@@ -3,11 +3,12 @@ import type { Dictionary } from "./types";
 export const en: Dictionary = {
   locale: "en",
   meta: {
-    title: "Tian, web developer in Parma: websites and custom software",
+    title: "Cristian Colletti | Web developer and IT specialist in Parma",
     description:
-      "Web developer in Parma: websites, custom software and digital tools for professionals and small businesses, explained in plain English. Free first call.",
-    ogTitle: "Tian: your digital world, untangled",
-    ogImageAlt: "Tian, web developer in Parma: “Your digital world, untangled.” Websites, custom software and digital solutions.",
+      "Cristian Colletti, software developer and IT consultant in Parma. Websites, custom business software, IT support and systems administration.",
+    ogTitle: "Cristian Colletti: your digital world, untangled",
+    ogImageAlt: "Cristian Colletti, web developer and IT specialist in Parma: “Your digital world, untangled.” Websites, custom software and IT support.",
+    jobTitle: "Software developer, IT consultant and systems administrator",
     ogLocale: "en_GB",
     language: "en-GB",
   },
@@ -24,7 +25,7 @@ export const en: Dictionary = {
   },
   ui: {
     skipLink: "Skip to content",
-    homeLabel: "Tian, home page",
+    homeLabel: "Cristian Colletti, home page",
     backHome: "Back to home",
     mainNav: "Main navigation",
     footerNav: "Secondary navigation",
@@ -66,9 +67,9 @@ export const en: Dictionary = {
   hero: {
     badge: "Available for new projects",
     title: "Your digital world, | *untangled.*",
-    subtitle: "Web developer and IT specialist in Parma: websites, custom business software and digital solutions.",
+    subtitle: "Cristian Colletti, web developer and IT specialist in Parma: websites, custom business software and IT support.",
     intro:
-      "I’m **Cristian**, better known as **Tian**. I work with professionals and small businesses, and I explain everything in plain English. You focus on your work: _I’ll take care of the rest._",
+      "Most people call me **Tian**. I work with professionals and small businesses, and I explain everything in plain English. You focus on your work: _I’ll take care of the rest._",
     secondary: "See some examples",
     reassurance: ["Free first call", "No commitment", "Zero jargon"],
     noteBefore: "Before: quite a tangle.",
@@ -76,9 +77,9 @@ export const en: Dictionary = {
   },
   about: {
     eyebrow: "About me",
-    title: "I’m Tian. I help people and businesses use technology *without the headache.*",
+    title: "I’m Cristian. I help people and businesses use technology *without the headache.*",
     paragraphs: [
-      "I work on my own, and that’s no accident: every project passes through my hands, from the first coffee to the final handover. No middlemen, no handoffs.",
+      "I’m an independent IT professional based in Parma: software developer, IT consultant and systems administrator. I work on my own, and that’s no accident: every project passes through my hands, from the first coffee to the final handover. No middlemen, no handoffs.",
       "I always start with a simple question, _what’s eating up your time today?_, and build the answer that fits best. Sometimes it’s a new website, sometimes a tailor-made tool. Sometimes the right advice is all it takes.",
     ],
     commitments: [
@@ -86,7 +87,7 @@ export const en: Dictionary = {
       { value: "24h", label: "at most before you hear back from me" },
       { value: "0", label: "jargon, hidden costs or surprises" },
     ],
-    portraitRole: "Digital consulting and projects · Parma",
+    portraitRole: "Developer and sysadmin · Parma",
   },
   translator: {
     eyebrow: "No jargon",
@@ -144,7 +145,7 @@ export const en: Dictionary = {
         id: "support",
         title: "An IT person you can count on",
         lead: "A computer playing up, a network to sort out, a website to update, even one I didn’t build, or a sudden question: you have a direct contact who actually gets back to you.",
-        examples: ["Computer technician", "Sysadmin: networks and servers", "Sites I didn’t build too", "Ongoing support"],
+        examples: ["IT technician", "Sysadmin: networks, servers and NAS", "Sites I didn’t build too", "Ongoing support"],
         idealFor: "For anyone who wants peace of mind, without having to chase anyone.",
       },
     ],
@@ -290,7 +291,7 @@ export const en: Dictionary = {
       },
       {
         q: "Do you only work in Parma?",
-        a: "I’m based in Parma, so if you’re nearby we can meet in person, maybe over a coffee. But I’m just as happy working remotely: we talk on the phone or by video call, wherever you are.",
+        a: "I’m based in Parma, so if you’re nearby we can meet in person, maybe over a coffee, or I can come to you, at home or in the office. But I’m just as happy working remotely: we talk on the phone or by video call, wherever you are.",
       },
       {
         q: "Will the website really be mine?",
@@ -342,7 +343,7 @@ export const en: Dictionary = {
   },
   footer: {
     claim: "Tailor-made tech, _in plain English._",
-    tagline: "Websites and tailor-made digital solutions for professionals and small businesses. Based in Parma, working across Italy.",
+    tagline: "Software developer, IT consultant and systems administrator in Parma. Websites, custom software and IT support for professionals and small businesses, across Italy.",
     navTitle: "Explore",
     servicesTitle: "Services",
     contactTitle: "Get in touch",
@@ -497,7 +498,7 @@ export const en: Dictionary = {
         serviceType: "Website design and development",
         eyebrow: "Websites · Parma",
         title: "A website that *feels like you,* | and gets found.",
-        lead: "I build websites for professionals and small businesses: thoughtful, fast and easy to use on mobile too. If you’re in **Parma** we can meet in person; otherwise we work remotely. From the first call to going live, and beyond, I’m your point of contact.",
+        lead: "I’m a web developer in Parma and I build websites for professionals and small businesses: thoughtful, fast and easy to use on mobile too. If you’re in **Parma** we can meet in person; otherwise we work remotely. From the first call to going live, and beyond, I’m your point of contact.",
         offer: {
           eyebrow: "What I can build",
           title: "From your business website *to a digital menu.*",
@@ -549,7 +550,7 @@ export const en: Dictionary = {
         serviceType: "Custom business software development",
         eyebrow: "Custom software · Parma",
         title: "The right tool is the one *made for you.*",
-        lead: "When off-the-shelf software isn’t enough, or forces you to work its way, I build the tool you need: easy to use and designed around how you work. For professionals and small businesses in **Parma**, or remotely.",
+        lead: "When off-the-shelf software isn’t enough, or forces you to work its way, as a software developer I build the tool you need: easy to use and designed around how you work. For professionals and small businesses in **Parma**, or remotely.",
         offer: {
           eyebrow: "What I can build",
           title: "Less repetitive work, *more time for everything else.*",
@@ -597,14 +598,14 @@ export const en: Dictionary = {
       },
       support: {
         meta: {
-          title: "IT support, computer technician and sysadmin in Parma",
-          description: "IT support in Parma: computers, networks and systems, websites including WordPress and ones I didn’t build, honest advice. Monthly plan or per job.",
+          title: "IT technician and sysadmin in Parma",
+          description: "IT technician and sysadmin in Parma: on-site support at home or in the office for computers, networks, Linux servers and NAS, WordPress sites too. Monthly plan or per job.",
         },
         nav: "Consulting and support",
-        serviceType: "IT support, computer technician and systems administration",
-        eyebrow: "Consulting and support · Parma",
+        serviceType: "IT support, IT technician and systems administration",
+        eyebrow: "IT technician · Parma",
         title: "An IT person you can trust, *when you need one.*",
-        lead: "You don’t always need a new project. Sometimes you need a computer that works again, a network sorted out, a website put back in shape, or someone to tell you honestly whether a cost makes sense. In person in **Parma**, or by phone and video call.",
+        lead: "You don’t always need a new project. Sometimes you need a computer that works again, a network sorted out, a website put back in shape, or someone to tell you honestly whether a cost makes sense. For individuals, professionals and small businesses: in person in **Parma**, including home visits, or by phone and video call.",
         offer: {
           eyebrow: "What I help with",
           title: "Computers, networks, websites *and honest advice.*",
@@ -612,9 +613,9 @@ export const en: Dictionary = {
             {
               title: "Computers and systems",
               items: [
-                { title: "Computer technician", text: "Slow computers, ones that won’t start or keep throwing errors, installs and set-up: I get the computers you work with back in shape." },
+                { title: "Computer technician", text: "Slow computers, ones that won’t start or keep throwing errors, installs and set-up: I get the computers you work with back in shape, at your home too." },
                 { title: "Networks and printers", text: "A connection that won’t reach, a printer that won’t print, devices that won’t talk to each other: I sort out the network in your office or shop." },
-                { title: "Systems administration", text: "The servers, email and services your business relies on: I set them up, keep them updated and step in when something goes wrong." },
+                { title: "Systems administration", text: "The Linux servers, NAS, email and services your business relies on: I set them up, keep them updated and step in when something goes wrong." },
               ],
             },
             {
@@ -641,7 +642,7 @@ export const en: Dictionary = {
           items: [
             { title: "You always talk to me", text: "One point of contact from start to finish: no middlemen, no handoffs." },
             { title: "I actually reply", text: "Usually within a few hours, within 24 at most, Monday to Friday from 1 pm to 8 pm." },
-            { title: "In person or remotely", text: "If you’re in Parma we can meet, maybe over a coffee. Otherwise by phone or video call." },
+            { title: "In person or remotely", text: "If you’re in Parma I can come to you, at home or in the office, or we can meet over a coffee. Otherwise by phone or video call." },
             { title: "Pay the way that suits you", text: "With a monthly plan, support is included; otherwise you only pay for medium and large changes. Small ones cost very little, often nothing." },
             { title: "No hard sell", text: "If you don’t need something, I’ll tell you, even if it means less work for me." },
           ],

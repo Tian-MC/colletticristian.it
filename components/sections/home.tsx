@@ -29,7 +29,7 @@ export function Home({ locale }: { locale: Locale }) {
     <>
       <main id={t.ids.main}>
         <Hero t={{ ...t.hero, cta: t.cta }} ids={t.ids} />
-        <About t={t.about} id={t.ids.about} name={site.name} />
+        <About t={t.about} id={t.ids.about} name={site.name} signature={site.alias} />
         <Translator t={t.translator} />
         <Services
           t={t.services}
